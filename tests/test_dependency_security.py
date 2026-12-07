@@ -54,7 +54,7 @@ def test_fastmcp_client_can_discover_and_call_lake_tools(monkeypatch):
     [
         ("fastmcp", "3.2.0"),
         ("mcp", "1.28.1"),
-        ("pyarrow", "23.0.1"),
+        ("pyarrow", "26.0.1"),
         ("sqlparse", "0.6.0"),
         ("cryptography", "50.0.0"),
         ("urllib3", "2.8.0"),
